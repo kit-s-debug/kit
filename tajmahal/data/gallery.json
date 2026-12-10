@@ -1,0 +1,75 @@
+{
+ "_readme": "Gallery tiles. image = key in tools/photos.py. shape: tall | wide | square. Run node tools/build.mjs after editing.",
+ "items": [
+  {
+   "image": "g-butter",
+   "shape": "tall",
+   "caption": "Butter chicken",
+   "alt": "Butter chicken in a copper serving bowl",
+   "h": 1200
+  },
+  {
+   "image": "g-spices",
+   "shape": "wide",
+   "caption": "Whole spices",
+   "alt": "Whole and ground spices with fresh coriander",
+   "h": 675
+  },
+  {
+   "image": "g-biryani",
+   "shape": "tall",
+   "caption": "Biryani",
+   "alt": "A biryani of fragrant basmati rice",
+   "h": 1200
+  },
+  {
+   "image": "g-tandoori",
+   "shape": "square",
+   "caption": "Chicken tikka",
+   "alt": "Chicken tikka in a black serving dish",
+   "h": 900
+  },
+  {
+   "image": "g-thali",
+   "shape": "wide",
+   "caption": "A thali to share",
+   "alt": "A steel thali of curries, dal and bread",
+   "h": 675
+  },
+  {
+   "image": "g-curry",
+   "shape": "tall",
+   "caption": "Rich, slow-cooked curry",
+   "alt": "A dark, rich curry in a pan",
+   "h": 1200
+  },
+  {
+   "image": "g-samosa",
+   "shape": "wide",
+   "caption": "Samosas and chutneys",
+   "alt": "Samosas served with green and tamarind chutneys",
+   "h": 675
+  },
+  {
+   "image": "g-bowls",
+   "shape": "tall",
+   "caption": "Curries and rice",
+   "alt": "Bowls of curry and rice from above",
+   "h": 1200
+  },
+  {
+   "image": "g-kebab",
+   "shape": "wide",
+   "caption": "Over the coals",
+   "alt": "Skewers of marinated meat over the coals",
+   "h": 675
+  },
+  {
+   "image": "g-biryani-bowl",
+   "shape": "wide",
+   "caption": "Chicken biryani",
+   "alt": "Chicken biryani in a white bowl",
+   "h": 675
+  }
+ ]
+}

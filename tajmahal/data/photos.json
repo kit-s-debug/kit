@@ -1,0 +1,122 @@
+{
+ "hero": {
+  "use": "Hero",
+  "id": "1617692855027-33b14f061079",
+  "thumb": 900
+ },
+ "order": {
+  "use": "Order band",
+  "id": "1626777552726-4a6b54c97e46",
+  "thumb": 900
+ },
+ "story-spices": {
+  "use": "Our Story: the spice box",
+  "id": "1532336414038-cf19250c5757",
+  "thumb": 900
+ },
+ "story-spoons": {
+  "use": "Our Story: spices",
+  "id": "1509358271058-acd22cc93898",
+  "thumb": 700
+ },
+ "story-tandoor": {
+  "use": "Our Story: fire and clay",
+  "id": "1628294895950-9805252327bc",
+  "thumb": 900
+ },
+ "story-curry": {
+  "use": "Our Story: the curry house",
+  "id": "1603894584373-5ac82b2ae398",
+  "thumb": 900
+ },
+ "story-naan": {
+  "use": "Our Story: bread",
+  "id": "1565557623262-b51c2513a641",
+  "thumb": 900
+ },
+ "menu-starters": {
+  "use": "Menu: Starters",
+  "id": "1601050690597-df0568f70950",
+  "thumb": 600
+ },
+ "menu-tandoor": {
+  "use": "Menu: From the Tandoor",
+  "id": "1567188040759-fb8a883dc6d8",
+  "thumb": 600
+ },
+ "menu-classics": {
+  "use": "Menu: Curry House Classics",
+  "id": "1606471191009-63994c53433b",
+  "thumb": 600
+ },
+ "menu-balti": {
+  "use": "Menu: Balti",
+  "id": "1631292784640-2b24be784d5d",
+  "thumb": 600
+ },
+ "menu-biryani": {
+  "use": "Menu: Biryani",
+  "id": "1589302168068-964664d93dc0",
+  "thumb": 600
+ },
+ "menu-veg": {
+  "use": "Menu: Vegetarian",
+  "id": "1567337710282-00832b415979",
+  "thumb": 600
+ },
+ "menu-breads": {
+  "use": "Menu: Rice & Breads",
+  "id": "1542367592-8849eb950fd8",
+  "thumb": 600
+ },
+ "g-butter": {
+  "use": "Gallery: Butter chicken",
+  "id": "1631452180519-c014fe946bc7",
+  "thumb": 600
+ },
+ "g-tandoori": {
+  "use": "Gallery: Chicken tikka",
+  "id": "1604908176997-125f25cc6f3d",
+  "thumb": 600
+ },
+ "g-curry": {
+  "use": "Gallery: Rich, slow-cooked curry",
+  "id": "1596797038530-2c107229654b",
+  "thumb": 600
+ },
+ "g-thali": {
+  "use": "Gallery: A thali to share",
+  "id": "1546833999-b9f581a1996d",
+  "thumb": 600
+ },
+ "g-biryani": {
+  "use": "Gallery: Biryani",
+  "id": "1563379091339-03b21ab4a4f8",
+  "thumb": 600
+ },
+ "g-samosa": {
+  "use": "Gallery: Samosas and chutneys",
+  "id": "1601050690117-94f5f6fa8bd7",
+  "thumb": 600
+ },
+ "g-spices": {
+  "use": "Gallery: Whole spices",
+  "id": "1596040033229-a9821ebd058d",
+  "thumb": 600
+ },
+ "g-bowls": {
+  "use": "Gallery: Curries and rice",
+  "id": "1585937421612-70a008356fbe",
+  "thumb": 600
+ },
+ "g-kebab": {
+  "use": "Gallery: Over the coals",
+  "id": "1599487488170-d11ec9c172f0",
+  "thumb": 600
+ },
+ "g-biryani-bowl": {
+  "use": "Gallery: Chicken biryani",
+  "id": "1631515243349-e0cb75fb8d3a",
+  "thumb": 600
+ }
+}

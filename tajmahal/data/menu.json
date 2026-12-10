@@ -1,0 +1,114 @@
+{
+  "_readme": "Edit dishes here, then run `node tools/build.mjs` to rebuild the menu in index.html. price: put a string such as \"8.95\" once the restaurant confirms it; null hides the price. fav: named as a customer favourite on Restaurantji. heat: 0-4, the typical heat of the classic dish. veg: vegetarian.",
+  "categories": [
+    {
+      "id": "starters",
+      "name": "Starters",
+      "tagline": "Small plates to begin, or to share",
+      "image": "menu-starters",
+      "imageAlt": "Golden onion bhajees",
+      "items": [
+        { "name": "Onion Bhajee", "desc": "Crisp fritters of sliced onion in a lightly spiced gram-flour batter.", "veg": true },
+        { "name": "Samosa", "desc": "Golden pastry parcels with a spiced filling, meat or vegetable." },
+        { "name": "Chicken Tikka", "desc": "Boneless chicken marinated in yoghurt and spices, cooked in the tandoor." },
+        { "name": "Lamb Tikka", "desc": "Tender pieces of lamb, marinated and charred in the tandoor.", "fav": true },
+        { "name": "Seekh Kebab", "desc": "Minced lamb with fresh herbs and spices, grilled on the skewer." },
+        { "name": "Prawn Puri", "desc": "Prawns in a spiced sauce, served on soft, puffed puri bread." }
+      ]
+    },
+    {
+      "id": "tandoor",
+      "name": "From the Tandoor",
+      "tagline": "Marinated, skewered and roasted in the clay oven",
+      "image": "menu-tandoor",
+      "imageAlt": "Tandoori chicken on a sizzling platter",
+      "items": [
+        { "name": "Tandoori Chicken", "desc": "Chicken on the bone, marinated in yoghurt and spices and roasted until charred at the edges.", "fav": true },
+        { "name": "Chicken Tikka", "desc": "Boneless chicken, marinated and roasted in the tandoor." },
+        { "name": "Lamb Tikka", "desc": "Marinated lamb, charred at the edges in the tandoor.", "fav": true },
+        { "name": "Chicken Shashlik", "desc": "Chicken tikka skewered with onion, peppers and tomato." },
+        { "name": "Tandoori Mixed Grill", "desc": "A sharing platter of tandoori chicken, tikka and seekh kebab." }
+      ]
+    },
+    {
+      "id": "classics",
+      "name": "Curry House Classics",
+      "tagline": "The dishes Britain’s Indian restaurants made famous",
+      "image": "menu-classics",
+      "imageAlt": "A rich, deep red curry in a copper bowl",
+      "items": [
+        { "name": "Butter Chicken", "desc": "Tandoori chicken in a smooth, buttery tomato sauce, gently spiced.", "fav": true, "heat": 0 },
+        { "name": "Chicken Tikka Masala", "desc": "Chicken tikka in a creamy, mildly spiced masala sauce.", "heat": 1 },
+        { "name": "Korma", "desc": "Mild and creamy, with coconut and ground almond.", "heat": 0 },
+        { "name": "Bhuna", "desc": "A thick, well-reduced sauce of onion, tomato and spices.", "heat": 2 },
+        { "name": "Rogan Josh", "desc": "A deep red sauce of tomato, garlic and aromatic spices.", "heat": 2 },
+        { "name": "Dhansak", "desc": "Sweet, sour and hot, cooked with lentils.", "heat": 2 },
+        { "name": "Chicken Madras", "desc": "A fairly hot, rich sauce with chilli and tomato.", "fav": true, "heat": 3 },
+        { "name": "Lamb Jalfrezi", "desc": "Lamb stir-cooked with onions, peppers and fresh green chilli.", "fav": true, "heat": 3 },
+        { "name": "Garlic Chicken", "desc": "Chicken cooked with plenty of garlic in a medium sauce.", "fav": true, "heat": 2 },
+        { "name": "Vindaloo", "desc": "Very hot, with a sharp, tangy edge.", "heat": 4 }
+      ]
+    },
+    {
+      "id": "balti",
+      "name": "Balti",
+      "tagline": "Cooked fast over high heat, served in the bowl",
+      "image": "menu-balti",
+      "imageAlt": "A balti dish served in a steel bowl",
+      "items": [
+        { "name": "Chicken Tikka Balti", "desc": "Chicken tikka cooked balti-style with onions, peppers and fresh coriander.", "fav": true, "heat": 2 },
+        { "name": "Lamb Balti", "desc": "Lamb in a fragrant, medium balti sauce.", "heat": 2 },
+        { "name": "Prawn Balti", "desc": "Prawns cooked balti-style with tomato and coriander.", "heat": 2 },
+        { "name": "Vegetable Balti", "desc": "Seasonal vegetables in a medium balti sauce.", "veg": true, "heat": 2 }
+      ]
+    },
+    {
+      "id": "biryani",
+      "name": "Biryani",
+      "tagline": "Fragrant rice, layered and cooked with spice",
+      "image": "menu-biryani",
+      "imageAlt": "A biryani of fragrant basmati rice",
+      "items": [
+        { "name": "Chicken Biryani", "desc": "Basmati rice cooked with chicken, whole spices and fried onion." },
+        { "name": "Lamb Biryani", "desc": "Fragrant rice layered with tender lamb." },
+        { "name": "Chicken Tikka Biryani", "desc": "Biryani rice with pieces of chicken tikka from the tandoor." },
+        { "name": "Vegetable Biryani", "desc": "Basmati rice cooked with vegetables and whole spices.", "veg": true }
+      ]
+    },
+    {
+      "id": "vegetarian",
+      "name": "Vegetarian",
+      "tagline": "Main dishes and sides, all meat-free",
+      "image": "menu-veg",
+      "imageAlt": "Yellow dal tadka with fresh coriander",
+      "items": [
+        { "name": "Mushroom Bhajee", "desc": "Mushrooms cooked with onion and aromatic spices. A side dish our customers love.", "veg": true, "fav": true },
+        { "name": "Saag Aloo", "desc": "Spinach and potato, cooked with garlic and cumin.", "veg": true },
+        { "name": "Bombay Potatoes", "desc": "Potatoes in a spiced tomato sauce.", "veg": true, "heat": 1 },
+        { "name": "Tarka Dal", "desc": "Yellow lentils finished with fried garlic.", "veg": true },
+        { "name": "Chana Masala", "desc": "Chickpeas in a tangy onion and tomato sauce.", "veg": true, "heat": 1 },
+        { "name": "Saag Paneer", "desc": "Indian cheese cooked with spinach.", "veg": true },
+        { "name": "Aloo Gobi", "desc": "Potato and cauliflower with turmeric and cumin.", "veg": true }
+      ]
+    },
+    {
+      "id": "breads",
+      "name": "Rice & Breads",
+      "tagline": "For scooping, tearing and sharing",
+      "image": "menu-breads",
+      "imageAlt": "Naan bread fresh from the tandoor",
+      "items": [
+        { "name": "Pilau Rice", "desc": "Basmati rice cooked with whole spices.", "veg": true },
+        { "name": "Plain Rice", "desc": "Steamed basmati rice.", "veg": true },
+        { "name": "Mushroom Rice", "desc": "Pilau rice with mushrooms.", "veg": true },
+        { "name": "Plain Naan", "desc": "Soft leavened bread from the tandoor.", "veg": true },
+        { "name": "Garlic Naan", "desc": "Naan topped with garlic and coriander.", "veg": true },
+        { "name": "Peshwari Naan", "desc": "Sweet naan filled with coconut, sultanas and almond.", "veg": true },
+        { "name": "Keema Naan", "desc": "Naan stuffed with spiced minced lamb." },
+        { "name": "Stuffed Paratha", "desc": "Flaky, buttery layered bread with a spiced filling.", "veg": true, "fav": true },
+        { "name": "Chapati", "desc": "Thin wholemeal flatbread.", "veg": true },
+        { "name": "Poppadoms", "desc": "Crisp and light, with chutneys.", "veg": true }
+      ]
+    }
+  ]
+}
