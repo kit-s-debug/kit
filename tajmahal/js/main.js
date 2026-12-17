@@ -334,6 +334,18 @@
     search.value = ""; vegBtn.setAttribute("aria-pressed", "false"); applyFilter(); search.focus();
   });
 
+  /* ------------------------------------------------- gallery strip arrows */
+  const strip = $("[data-strip]");
+  if (strip) {
+    const by = (dir) => {
+      const tile = $(".tile", strip);
+      const w = tile ? tile.getBoundingClientRect().width + 16 : strip.clientWidth * 0.8;
+      strip.scrollBy({ left: dir * w, behavior: reduced ? "auto" : "smooth" });
+    };
+    $("[data-strip-prev]").addEventListener("click", () => by(-1));
+    $("[data-strip-next]").addEventListener("click", () => by(1));
+  }
+
   /* --------------------------------------------------------- lightbox */
   const lb = $("[data-lightbox]");
   const lbImg = $("[data-lb-img]"), lbCap = $("[data-lb-cap]"), lbCount = $("[data-lb-count]");

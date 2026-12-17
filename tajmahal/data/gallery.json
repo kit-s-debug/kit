@@ -26,22 +26,6 @@
    "h": 675
   },
   {
-   "image": "g-windows",
-   "shape": "wide",
-   "caption": "Window tables",
-   "alt": "Round and square tables beside the lit front windows",
-   "own": true,
-   "h": 675
-  },
-  {
-   "image": "g-butter",
-   "shape": "tall",
-   "caption": "Butter chicken",
-   "alt": "Butter chicken in a copper serving bowl",
-   "own": false,
-   "h": 1200
-  },
-  {
    "image": "g-room-green",
    "shape": "tall",
    "caption": "Soft light, crystal pendants",
@@ -50,11 +34,11 @@
    "h": 1200
   },
   {
-   "image": "g-thali",
+   "image": "g-windows",
    "shape": "wide",
-   "caption": "A thali to share",
-   "alt": "A steel thali of curries, dal and bread",
-   "own": false,
+   "caption": "Window tables",
+   "alt": "Round and square tables beside the lit front windows",
+   "own": true,
    "h": 675
   },
   {
@@ -66,35 +50,11 @@
    "h": 675
   },
   {
-   "image": "g-tandoori",
-   "shape": "square",
-   "caption": "Chicken tikka",
-   "alt": "Chicken tikka in a black serving dish",
-   "own": false,
-   "h": 900
-  },
-  {
    "image": "g-room-wide",
    "shape": "wide",
    "caption": "Evening in the dining room",
    "alt": "The dining room set for the evening beside the front windows",
    "own": true,
-   "h": 675
-  },
-  {
-   "image": "g-samosa",
-   "shape": "wide",
-   "caption": "Samosas and chutneys",
-   "alt": "Samosas served with green and tamarind chutneys",
-   "own": false,
-   "h": 675
-  },
-  {
-   "image": "g-biryani-bowl",
-   "shape": "wide",
-   "caption": "Chicken biryani",
-   "alt": "Chicken biryani in a white bowl",
-   "own": false,
    "h": 675
   }
  ]

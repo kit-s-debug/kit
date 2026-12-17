@@ -13,27 +13,16 @@ cd tajmahal && python3 -m http.server 8000   # then open http://localhost:8000
 ## Sections
 
 1. **Opening curtain.** The arch mark draws itself in gold, then two charcoal panels part. It plays once per visit and is skipped for reduced motion.
-2. **Hero.** A full-screen photo of the real dining room settles from a slow zoom. The name and lines rise in a stagger over a slowly turning gold rosette, with jali screens at the edges. A live bar shows "Open now · until 10:30pm" or when it next opens, worked out in UK time.
-3. **Our Story.** An editorial section on the spice box, the tandoor, the curry house and the balti, and bread at the table. Images reveal from the bottom as you scroll.
-4. **Inside Taj Mahal.** The restaurant's own photos of the dining room and reception, layered beside the text, with a "Book a Table" call button.
-5. **Customer favourites.** A slow marquee of the dishes that Restaurantji lists as customer favourites.
-6. **From the kitchen.** A grid of seven curry photos (illustrative, Unsplash) leading into the menu.
-7. **Menu.**
-   - Seven tabbed sections with a sticky bar: arrow keys and Home/End work.
-   - Live search with highlighting.
-   - A vegetarian filter.
-   - Markers for customer favourites and for typical heat.
-   - Each section has a photo with a clip-reveal transition.
-8. **Gallery.** A masonry layout with hover zoom and a lightbox that works with keyboard, swipe and focus.
-9. **Why Taj Mahal.** Five cards, each based on public ratings or recurring review themes.
-10. **Reviews.** The Tripadvisor and Google scores, Restaurantji's diner scores, and five verbatim Tripadvisor review titles, each linked to the review.
-11. **Order band.** The phone number large, with Call, Directions and Menu buttons.
-12. **Visit & Order.**
-    - Dine in, collection and delivery.
-    - The phone number and address.
-    - Opening hours with today highlighted.
-    - A click-to-load Google map, so nothing loads from Google until the visitor asks.
-13. **Footer.** Navigation, contact details, hours, the food hygiene rating and the photo credits link.
+2. **Hero.** A full-screen photo of the real dining room settles from a slow zoom, with a live "Open now / opens at" bar worked out in UK time.
+3. **At a glance.** Four key facts in large gold-accented figures: 4.4/5 food rating, 365+ Tripadvisor reviews, food hygiene 4 (Good), open six nights from 5pm.
+4. **Our story.** One short paragraph beside the restaurant's own dining room and reception photos, with a "Book a Table" call button.
+5. **From the kitchen.** A grid of seven curry photos (illustrative, Unsplash) with the dishes diners mention most.
+6. **Menu.** Seven tabbed sections with a sticky bar, live search, a vegetarian filter and heat markers. Prices show only where a `price` is set.
+7. **Reviews.** One large verbatim Tripadvisor review title, with the Tripadvisor and Google scores and three more titles beside it.
+8. **A look inside.** A sideways-scrolling strip of the restaurant's own photos, with arrow buttons and a lightbox.
+9. **Order band.** The phone number large, over the bar photo, with Call and Directions buttons.
+10. **Find us.** Phone, address, opening hours (today highlighted) and a click-to-load map.
+11. **Footer.** Navigation, contact details, hours, the food hygiene rating and the photo credits link.
 
 ## Design
 

@@ -1,29 +1,4 @@
 {
- "story-spices": {
-  "use": "Our Story: the spice box",
-  "id": "1532336414038-cf19250c5757",
-  "thumb": 900
- },
- "story-spoons": {
-  "use": "Our Story: spices",
-  "id": "1509358271058-acd22cc93898",
-  "thumb": 700
- },
- "story-tandoor": {
-  "use": "Our Story: fire and clay",
-  "id": "1628294895950-9805252327bc",
-  "thumb": 900
- },
- "story-curry": {
-  "use": "Our Story: the curry house",
-  "id": "1603894584373-5ac82b2ae398",
-  "thumb": 900
- },
- "story-naan": {
-  "use": "Our Story: bread",
-  "id": "1565557623262-b51c2513a641",
-  "thumb": 900
- },
  "menu-starters": {
   "use": "Menu: Starters",
   "id": "1601050690597-df0568f70950",
@@ -57,31 +32,6 @@
  "menu-breads": {
   "use": "Menu: Rice & Breads",
   "id": "1542367592-8849eb950fd8",
-  "thumb": 600
- },
- "g-butter": {
-  "use": "Gallery: Butter chicken",
-  "id": "1631452180519-c014fe946bc7",
-  "thumb": 600
- },
- "g-tandoori": {
-  "use": "Gallery: Chicken tikka",
-  "id": "1604908176997-125f25cc6f3d",
-  "thumb": 600
- },
- "g-thali": {
-  "use": "Gallery: A thali to share",
-  "id": "1546833999-b9f581a1996d",
-  "thumb": 600
- },
- "g-samosa": {
-  "use": "Gallery: Samosas and chutneys",
-  "id": "1601050690117-94f5f6fa8bd7",
-  "thumb": 600
- },
- "g-biryani-bowl": {
-  "use": "Gallery: Chicken biryani",
-  "id": "1631515243349-e0cb75fb8d3a",
   "thumb": 600
  },
  "c-tikka": {
