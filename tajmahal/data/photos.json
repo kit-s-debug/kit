@@ -83,5 +83,40 @@
   "use": "Gallery: Chicken biryani",
   "id": "1631515243349-e0cb75fb8d3a",
   "thumb": 600
+ },
+ "c-tikka": {
+  "use": "Curries: chicken tikka masala",
+  "id": "1772730064970-a7b2735c93b9",
+  "thumb": 700
+ },
+ "c-chicken-rice": {
+  "use": "Curries: chicken curry with rice",
+  "id": "1742599361539-f096753d1100",
+  "thumb": 500
+ },
+ "c-paratha": {
+  "use": "Curries: curry, rice and paratha",
+  "id": "1710091691780-c7eb0dc50cf8",
+  "thumb": 600
+ },
+ "c-share": {
+  "use": "Curries: dishes to share",
+  "id": "1767114915989-c6ab3c8fc42e",
+  "thumb": 600
+ },
+ "c-poppadoms": {
+  "use": "Curries: home-style chicken curry",
+  "id": "1708782344490-9026aaa5eec7",
+  "thumb": 700
+ },
+ "c-bone": {
+  "use": "Curries: chicken on the bone",
+  "id": "1764304733301-3a9f335f0c67",
+  "thumb": 600
+ },
+ "c-pan": {
+  "use": "Curries: curry with poppadoms and rice",
+  "id": "1707448829764-9474458021ed",
+  "thumb": 600
  }
 }

@@ -17,22 +17,23 @@ cd tajmahal && python3 -m http.server 8000   # then open http://localhost:8000
 3. **Our Story.** An editorial section on the spice box, the tandoor, the curry house and the balti, and bread at the table. Images reveal from the bottom as you scroll.
 4. **Inside Taj Mahal.** The restaurant's own photos of the dining room and reception, layered beside the text, with a "Book a Table" call button.
 5. **Customer favourites.** A slow marquee of the dishes that Restaurantji lists as customer favourites.
-6. **Menu.**
+6. **From the kitchen.** A grid of seven curry photos (illustrative, Unsplash) leading into the menu.
+7. **Menu.**
    - Seven tabbed sections with a sticky bar: arrow keys and Home/End work.
    - Live search with highlighting.
    - A vegetarian filter.
    - Markers for customer favourites and for typical heat.
    - Each section has a photo with a clip-reveal transition.
-7. **Gallery.** A masonry layout with hover zoom and a lightbox that works with keyboard, swipe and focus.
-8. **Why Taj Mahal.** Five cards, each based on public ratings or recurring review themes.
-9. **Reviews.** The Tripadvisor and Google scores, Restaurantji's diner scores, and five verbatim Tripadvisor review titles, each linked to the review.
-10. **Order band.** The phone number large, with Call, Directions and Menu buttons.
-11. **Visit & Order.**
+8. **Gallery.** A masonry layout with hover zoom and a lightbox that works with keyboard, swipe and focus.
+9. **Why Taj Mahal.** Five cards, each based on public ratings or recurring review themes.
+10. **Reviews.** The Tripadvisor and Google scores, Restaurantji's diner scores, and five verbatim Tripadvisor review titles, each linked to the review.
+11. **Order band.** The phone number large, with Call, Directions and Menu buttons.
+12. **Visit & Order.**
     - Dine in, collection and delivery.
     - The phone number and address.
     - Opening hours with today highlighted.
     - A click-to-load Google map, so nothing loads from Google until the visitor asks.
-12. **Footer.** Navigation, contact details, hours, the food hygiene rating and the photo credits link.
+13. **Footer.** Navigation, contact details, hours, the food hygiene rating and the photo credits link.
 
 ## Design
 
