@@ -35,14 +35,15 @@ cd tajmahal && python3 -m http.server 8000   # then open http://localhost:8000
 
 ## Design
 
+Charcoal grey and antique gold. (The CSS variable names still say burgundy and ivory from the first version; their values are now greys.)
+
 | Token | Value | Use |
 |---|---|---|
-| `--maroon` / `--wine-900` | `#3a0d16` / `#2a0911` | Menu, footer, mobile menu, intro |
-| `--burgundy` | `#5a1421` | Accents, the lead card |
-| `--gold` / `--gold-light` | `#c09a55` / `#dcc28c` | Hairlines, ornaments, buttons, accents on dark |
-| `--gold-deep` | `#84611f` | Small gold text on ivory (4.6:1) |
-| `--ivory` / `--cream` | `#f8f2e6` / `#f0e6d2` | Light sections |
-| `--charcoal` | `#1b1715` | The "Why" section |
+| `--maroon` / `--wine-900` | `#1f1f1f` / `#171717` | Menu, footer, mobile menu, intro, nav |
+| `--charcoal` | `#262523` | The "Why" section |
+| `--gold` / `--gold-light` | `#c09a55` / `#dcc28c` | Hairlines, ornaments, buttons, the lead card, accents on dark |
+| `--gold-deep` | `#84611f` | Italic headings, links and small gold text on light grey (4.5:1 or better) |
+| `--ivory` / `--cream` | `#f4f3f0` / `#e9e7e3` | Light warm-grey sections |
 
 - **Type:**
   - Cinzel for the name and small capitals.
