@@ -1,67 +1,92 @@
 {
- "_readme": "Gallery tiles. image = key in tools/photos.py. shape: tall | wide | square. Run node tools/build.mjs after editing.",
+ "_readme": "Gallery tiles. image = key in tools/photos.py. shape: tall | wide | square. own = the restaurant's own photo (false = illustrative stock). Run node tools/build.mjs after editing.",
  "items": [
+  {
+   "image": "g-room-pink",
+   "shape": "wide",
+   "caption": "The dining room",
+   "alt": "The dining room with tiled pillars, set tables and a pink-lit ceiling cove",
+   "own": true,
+   "h": 675
+  },
+  {
+   "image": "g-setting",
+   "shape": "tall",
+   "caption": "Tables laid for the evening",
+   "alt": "A long table set with square white plates and folded napkins",
+   "own": true,
+   "h": 1200
+  },
+  {
+   "image": "g-bar-shelves",
+   "shape": "wide",
+   "caption": "Behind the bar",
+   "alt": "Glassware, a crystal trophy and model Taj Mahals on the shelves behind the bar",
+   "own": true,
+   "h": 675
+  },
+  {
+   "image": "g-windows",
+   "shape": "wide",
+   "caption": "Window tables",
+   "alt": "Round and square tables beside the lit front windows",
+   "own": true,
+   "h": 675
+  },
   {
    "image": "g-butter",
    "shape": "tall",
    "caption": "Butter chicken",
    "alt": "Butter chicken in a copper serving bowl",
+   "own": false,
    "h": 1200
   },
   {
-   "image": "g-spices",
-   "shape": "wide",
-   "caption": "Whole spices",
-   "alt": "Whole and ground spices with fresh coriander",
-   "h": 675
-  },
-  {
-   "image": "g-biryani",
+   "image": "g-room-green",
    "shape": "tall",
-   "caption": "Biryani",
-   "alt": "A biryani of fragrant basmati rice",
+   "caption": "Soft light, crystal pendants",
+   "alt": "Tables beneath a crystal light fitting and a green-lit ceiling cove",
+   "own": true,
    "h": 1200
-  },
-  {
-   "image": "g-tandoori",
-   "shape": "square",
-   "caption": "Chicken tikka",
-   "alt": "Chicken tikka in a black serving dish",
-   "h": 900
   },
   {
    "image": "g-thali",
    "shape": "wide",
    "caption": "A thali to share",
    "alt": "A steel thali of curries, dal and bread",
+   "own": false,
    "h": 675
   },
   {
-   "image": "g-curry",
-   "shape": "tall",
-   "caption": "Rich, slow-cooked curry",
-   "alt": "A dark, rich curry in a pan",
-   "h": 1200
+   "image": "g-bar",
+   "shape": "wide",
+   "caption": "The bar and reception",
+   "alt": "The wooden bar counter beneath a crystal chandelier, with framed photos on the wall",
+   "own": true,
+   "h": 675
+  },
+  {
+   "image": "g-tandoori",
+   "shape": "square",
+   "caption": "Chicken tikka",
+   "alt": "Chicken tikka in a black serving dish",
+   "own": false,
+   "h": 900
+  },
+  {
+   "image": "g-room-wide",
+   "shape": "wide",
+   "caption": "Evening in the dining room",
+   "alt": "The dining room set for the evening beside the front windows",
+   "own": true,
+   "h": 675
   },
   {
    "image": "g-samosa",
    "shape": "wide",
    "caption": "Samosas and chutneys",
    "alt": "Samosas served with green and tamarind chutneys",
-   "h": 675
-  },
-  {
-   "image": "g-bowls",
-   "shape": "tall",
-   "caption": "Curries and rice",
-   "alt": "Bowls of curry and rice from above",
-   "h": 1200
-  },
-  {
-   "image": "g-kebab",
-   "shape": "wide",
-   "caption": "Over the coals",
-   "alt": "Skewers of marinated meat over the coals",
+   "own": false,
    "h": 675
   },
   {
@@ -69,6 +94,7 @@
    "shape": "wide",
    "caption": "Chicken biryani",
    "alt": "Chicken biryani in a white bowl",
+   "own": false,
    "h": 675
   }
  ]

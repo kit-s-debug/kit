@@ -1,121 +1,175 @@
 {
  "hero": {
-  "id": "1617692855027-33b14f061079",
+  "id": "IMG_1420",
+  "own": true,
   "w": 2400,
   "h": 1600
  },
  "order": {
-  "id": "1626777552726-4a6b54c97e46",
+  "id": "IMG_1421",
+  "own": true,
   "w": 1600,
   "h": 1067
  },
+ "room-main": {
+  "id": "IMG_1417",
+  "own": true,
+  "w": 1600,
+  "h": 1200
+ },
+ "room-reception": {
+  "id": "IMG_1425",
+  "own": true,
+  "w": 1200,
+  "h": 900
+ },
+ "room-setting": {
+  "id": "IMG_1428",
+  "own": true,
+  "w": 900,
+  "h": 1125
+ },
+ "g-room-pink": {
+  "id": "IMG_1416",
+  "own": true,
+  "w": 1600,
+  "h": 1200
+ },
+ "g-setting": {
+  "id": "IMG_1418",
+  "own": true,
+  "w": 1600,
+  "h": 2133
+ },
+ "g-bar-shelves": {
+  "id": "IMG_1422",
+  "own": true,
+  "w": 1600,
+  "h": 1200
+ },
+ "g-room-green": {
+  "id": "IMG_1419",
+  "own": true,
+  "w": 1600,
+  "h": 2133
+ },
+ "g-windows": {
+  "id": "IMG_1415",
+  "own": true,
+  "w": 1600,
+  "h": 1200
+ },
+ "g-room-wide": {
+  "id": "IMG_1427",
+  "own": true,
+  "w": 1600,
+  "h": 1200
+ },
+ "g-bar": {
+  "id": "IMG_1426",
+  "own": true,
+  "w": 1600,
+  "h": 1200
+ },
  "story-spices": {
   "id": "1532336414038-cf19250c5757",
+  "own": false,
   "w": 1400,
   "h": 1750
  },
  "story-spoons": {
   "id": "1509358271058-acd22cc93898",
+  "own": false,
   "w": 700,
   "h": 700
  },
  "story-tandoor": {
   "id": "1628294895950-9805252327bc",
+  "own": false,
   "w": 1600,
   "h": 1067
  },
  "story-curry": {
   "id": "1603894584373-5ac82b2ae398",
+  "own": false,
   "w": 1600,
   "h": 1067
  },
  "story-naan": {
   "id": "1565557623262-b51c2513a641",
+  "own": false,
   "w": 1120,
   "h": 1400
  },
  "menu-starters": {
   "id": "1601050690597-df0568f70950",
+  "own": false,
   "w": 900,
   "h": 1125
  },
  "menu-tandoor": {
   "id": "1567188040759-fb8a883dc6d8",
+  "own": false,
   "w": 900,
   "h": 1125
  },
  "menu-classics": {
   "id": "1606471191009-63994c53433b",
+  "own": false,
   "w": 900,
   "h": 1125
  },
  "menu-balti": {
   "id": "1631292784640-2b24be784d5d",
+  "own": false,
   "w": 900,
   "h": 1125
  },
  "menu-biryani": {
   "id": "1589302168068-964664d93dc0",
+  "own": false,
   "w": 900,
   "h": 1125
  },
  "menu-veg": {
   "id": "1567337710282-00832b415979",
+  "own": false,
   "w": 900,
   "h": 1125
  },
  "menu-breads": {
   "id": "1542367592-8849eb950fd8",
+  "own": false,
   "w": 900,
   "h": 1125
  },
  "g-butter": {
   "id": "1631452180519-c014fe946bc7",
+  "own": false,
   "w": 1600,
   "h": 2133
  },
  "g-tandoori": {
   "id": "1604908176997-125f25cc6f3d",
+  "own": false,
   "w": 1600,
   "h": 1600
  },
- "g-curry": {
-  "id": "1596797038530-2c107229654b",
-  "w": 1600,
-  "h": 2133
- },
  "g-thali": {
   "id": "1546833999-b9f581a1996d",
+  "own": false,
   "w": 1600,
   "h": 1200
- },
- "g-biryani": {
-  "id": "1563379091339-03b21ab4a4f8",
-  "w": 1600,
-  "h": 2133
  },
  "g-samosa": {
   "id": "1601050690117-94f5f6fa8bd7",
-  "w": 1600,
-  "h": 1200
- },
- "g-spices": {
-  "id": "1596040033229-a9821ebd058d",
-  "w": 1600,
-  "h": 1200
- },
- "g-bowls": {
-  "id": "1585937421612-70a008356fbe",
-  "w": 1600,
-  "h": 2133
- },
- "g-kebab": {
-  "id": "1599487488170-d11ec9c172f0",
+  "own": false,
   "w": 1600,
   "h": 1200
  },
  "g-biryani-bowl": {
   "id": "1631515243349-e0cb75fb8d3a",
+  "own": false,
   "w": 1600,
   "h": 1200
  }

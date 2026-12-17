@@ -8,30 +8,31 @@ It's static HTML, CSS and JS with no build step needed to view it, like the othe
 cd tajmahal && python3 -m http.server 8000   # then open http://localhost:8000
 ```
 
-> **The photography is illustrative.** No usable photos of the real restaurant, its dishes or its menu could be downloaded. Every food photo comes from Unsplash. The page says so in the gallery and on `credits.html`. Replace them with the restaurant's own photos before launch (see "Swapping photos").
+> **Photography.** The hero, the "Inside Taj Mahal" section, the order band and the interior gallery photos are the restaurant's own (dining room, bar and reception, taken December 2026; some Christmas decorations are visible). The food photos are still illustrative Unsplash images: the gallery tags them "Illustrative" and `credits.html` lists them. Replace them with the restaurant's own dish photos before launch (see "Swapping photos").
 
 ## Sections
 
-1. **Opening curtain.** The arch mark draws itself in gold, then two burgundy panels part. It plays once per visit and is skipped for reduced motion.
-2. **Hero.** A full-screen photo settles from a slow zoom. The name and lines rise in a stagger over a slowly turning gold rosette, with jali screens at the edges. A live bar shows "Open now · until 10:30pm" or when it next opens, worked out in UK time.
+1. **Opening curtain.** The arch mark draws itself in gold, then two charcoal panels part. It plays once per visit and is skipped for reduced motion.
+2. **Hero.** A full-screen photo of the real dining room settles from a slow zoom. The name and lines rise in a stagger over a slowly turning gold rosette, with jali screens at the edges. A live bar shows "Open now · until 10:30pm" or when it next opens, worked out in UK time.
 3. **Our Story.** An editorial section on the spice box, the tandoor, the curry house and the balti, and bread at the table. Images reveal from the bottom as you scroll.
-4. **Customer favourites.** A slow marquee of the dishes that Restaurantji lists as customer favourites.
-5. **Menu.**
+4. **Inside Taj Mahal.** The restaurant's own photos of the dining room and reception, layered beside the text, with a "Book a Table" call button.
+5. **Customer favourites.** A slow marquee of the dishes that Restaurantji lists as customer favourites.
+6. **Menu.**
    - Seven tabbed sections with a sticky bar: arrow keys and Home/End work.
    - Live search with highlighting.
    - A vegetarian filter.
    - Markers for customer favourites and for typical heat.
    - Each section has a photo with a clip-reveal transition.
-6. **Gallery.** A masonry layout with hover zoom and a lightbox that works with keyboard, swipe and focus.
-7. **Why Taj Mahal.** Five cards, each based on public ratings or recurring review themes.
-8. **Reviews.** The Tripadvisor and Google scores, Restaurantji's diner scores, and five verbatim Tripadvisor review titles, each linked to the review.
-9. **Order band.** The phone number large, with Call, Directions and Menu buttons.
-10. **Visit & Order.**
+7. **Gallery.** A masonry layout with hover zoom and a lightbox that works with keyboard, swipe and focus.
+8. **Why Taj Mahal.** Five cards, each based on public ratings or recurring review themes.
+9. **Reviews.** The Tripadvisor and Google scores, Restaurantji's diner scores, and five verbatim Tripadvisor review titles, each linked to the review.
+10. **Order band.** The phone number large, with Call, Directions and Menu buttons.
+11. **Visit & Order.**
     - Dine in, collection and delivery.
     - The phone number and address.
     - Opening hours with today highlighted.
     - A click-to-load Google map, so nothing loads from Google until the visitor asks.
-11. **Footer.** Navigation, contact details, hours, the food hygiene rating and the photo credits link.
+12. **Footer.** Navigation, contact details, hours, the food hygiene rating and the photo credits link.
 
 ## Design
 
@@ -72,9 +73,9 @@ Charcoal grey and antique gold. (The CSS variable names still say burgundy and i
   - the footer and the JSON-LD
 - **Swapping photos:**
   1. Put the source JPEGs in a folder.
-  2. Point the entries in `tools/photos.py` at them.
+  2. Point the entries in `tools/photos.py` at them (file stem; names starting `IMG_` get the lighter grade used for the restaurant's own photos, and EXIF orientation is applied).
   3. Run `python3 tools/photos.py <folder>`. It crops, grades and writes every WebP size.
-  4. Update `data/photos.json` and run `node tools/build.mjs`.
+  4. Update `data/photos.json` (stock photo credits only) and, for gallery tiles, `data/gallery.json` (`"own": false` adds the Illustrative tag), then run `node tools/build.mjs`.
 - **Share image and icons:** run `node tools/og/shoot.mjs`.
 
 ## Content and facts

@@ -280,6 +280,35 @@
   </article>
 </section>
 
+<!-- ================================================================ THE DINING ROOM (the restaurant's own photos) -->
+<section class="room" id="inside" aria-labelledby="room-title">
+  <div class="container room__grid">
+    <figure class="room__main" data-clip>
+      <img src="assets/photos/room-main-900.webp" srcset="assets/photos/room-main-900.webp 900w, assets/photos/room-main-1600.webp 1600w" sizes="(min-width: 900px) 58vw, 92vw" alt="The Taj Mahal dining room: rows of set tables with grey upholstered chairs beneath a lit ceiling cove" width="1600" height="1200" loading="lazy" decoding="async">
+    </figure>
+    <div class="room__text">
+      <p class="eyebrow eyebrow--light" data-reveal>Inside Taj Mahal</p>
+      <h2 class="display display--light" id="room-title" data-split>Take a seat.<br><em>Stay a while.</em></h2>
+      <svg class="flourish room__flourish" data-reveal aria-hidden="true"><use href="#flourish"/></svg>
+      <p data-reveal>Tables for two, tables for ten. Our dining room on Milford Road is laid for quiet suppers and big get-togethers alike, with soft light, crystal pendants and tables laid ready for the evening.</p>
+      <p data-reveal>Planning a birthday, a work do or a family meal? Call us to book a table.</p>
+      <div class="room__actions" data-reveal>
+        <a class="btn btn--gold" href="tel:+441437763610"><svg class="icon" aria-hidden="true"><use href="#i-table"/></svg><span>Book a Table</span></a>
+        <a class="link-arrow link-arrow--light" href="#gallery">More photos <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+    <figure class="room__side room__side--a" data-clip data-parallax="-30">
+      <img src="assets/photos/room-reception-700.webp" srcset="assets/photos/room-reception-700.webp 700w, assets/photos/room-reception-1200.webp 1200w" sizes="(min-width: 900px) 30vw, 92vw" alt="The reception area, with a large painted landscape above leather chairs and a crystal chandelier" width="1200" height="900" loading="lazy" decoding="async">
+      <figcaption>Reception</figcaption>
+    </figure>
+    <figure class="room__side room__side--b" data-clip>
+      <img src="assets/photos/room-setting-600.webp" srcset="assets/photos/room-setting-600.webp 600w, assets/photos/room-setting-900.webp 900w" sizes="(min-width: 900px) 22vw, 60vw" alt="A table laid with white square plates, folded napkins and cutlery" width="900" height="1125" loading="lazy" decoding="async">
+      <figcaption>Set for dinner</figcaption>
+    </figure>
+  </div>
+  <p class="room__credit container">Photographed at Taj Mahal, 1–2 Milford Road</p>
+</section>
+
 <!-- ================================================================ FAVOURITES STRIP -->
 <section class="favs" aria-labelledby="favs-title">
   <div class="favs__head container">
@@ -811,68 +840,97 @@
   <div class="container">
     <div class="gallery__head">
       <p class="eyebrow" data-reveal>Gallery</p>
-      <h2 class="display" id="gallery-title" data-split>A feast<br><em>for the eyes.</em></h2>
-      <p class="gallery__note" data-reveal>Illustrative photography. To be replaced with Taj Mahal’s own photos.</p>
+      <h2 class="display" id="gallery-title" data-split>A look<br><em>inside.</em></h2>
+      <p class="gallery__note" data-reveal>Dining room photos are Taj Mahal’s own. Dish photos are illustrative, until the kitchen’s own are added.</p>
     </div>
     <div class="masonry" data-gallery>
       <!-- GALLERY:ITEMS -->
+      <figure class="tile tile--wide" data-tile>
+        <button class="tile__btn" type="button" data-lb-open="0" data-full="assets/photos/g-room-pink-1600.webp" data-caption="The dining room" data-alt="The dining room with tiled pillars, set tables and a pink-lit ceiling cove">
+          <img src="assets/photos/g-room-pink-900.webp" srcset="assets/photos/g-room-pink-600.webp 600w, assets/photos/g-room-pink-900.webp 900w" sizes="(min-width: 1000px) 32vw, (min-width: 600px) 48vw, 92vw" alt="The dining room with tiled pillars, set tables and a pink-lit ceiling cove" width="900" height="675" loading="lazy" decoding="async">
+
+          <span class="tile__cap"><span>The dining room</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></span>
+        </button>
+      </figure>
       <figure class="tile tile--tall" data-tile>
-        <button class="tile__btn" type="button" data-lb-open="0" data-full="assets/photos/g-butter-1600.webp" data-caption="Butter chicken" data-alt="Butter chicken in a copper serving bowl">
-          <img src="assets/photos/g-butter-900.webp" srcset="assets/photos/g-butter-600.webp 600w, assets/photos/g-butter-900.webp 900w" sizes="(min-width: 1000px) 32vw, (min-width: 600px) 48vw, 92vw" alt="Butter chicken in a copper serving bowl" width="900" height="1200" loading="lazy" decoding="async">
-          <span class="tile__cap"><span>Butter chicken</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></span>
+        <button class="tile__btn" type="button" data-lb-open="1" data-full="assets/photos/g-setting-1600.webp" data-caption="Tables laid for the evening" data-alt="A long table set with square white plates and folded napkins">
+          <img src="assets/photos/g-setting-900.webp" srcset="assets/photos/g-setting-600.webp 600w, assets/photos/g-setting-900.webp 900w" sizes="(min-width: 1000px) 32vw, (min-width: 600px) 48vw, 92vw" alt="A long table set with square white plates and folded napkins" width="900" height="1200" loading="lazy" decoding="async">
+
+          <span class="tile__cap"><span>Tables laid for the evening</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></span>
         </button>
       </figure>
       <figure class="tile tile--wide" data-tile>
-        <button class="tile__btn" type="button" data-lb-open="1" data-full="assets/photos/g-spices-1600.webp" data-caption="Whole spices" data-alt="Whole and ground spices with fresh coriander">
-          <img src="assets/photos/g-spices-900.webp" srcset="assets/photos/g-spices-600.webp 600w, assets/photos/g-spices-900.webp 900w" sizes="(min-width: 1000px) 32vw, (min-width: 600px) 48vw, 92vw" alt="Whole and ground spices with fresh coriander" width="900" height="675" loading="lazy" decoding="async">
-          <span class="tile__cap"><span>Whole spices</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></span>
+        <button class="tile__btn" type="button" data-lb-open="2" data-full="assets/photos/g-bar-shelves-1600.webp" data-caption="Behind the bar" data-alt="Glassware, a crystal trophy and model Taj Mahals on the shelves behind the bar">
+          <img src="assets/photos/g-bar-shelves-900.webp" srcset="assets/photos/g-bar-shelves-600.webp 600w, assets/photos/g-bar-shelves-900.webp 900w" sizes="(min-width: 1000px) 32vw, (min-width: 600px) 48vw, 92vw" alt="Glassware, a crystal trophy and model Taj Mahals on the shelves behind the bar" width="900" height="675" loading="lazy" decoding="async">
+
+          <span class="tile__cap"><span>Behind the bar</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></span>
+        </button>
+      </figure>
+      <figure class="tile tile--wide" data-tile>
+        <button class="tile__btn" type="button" data-lb-open="3" data-full="assets/photos/g-windows-1600.webp" data-caption="Window tables" data-alt="Round and square tables beside the lit front windows">
+          <img src="assets/photos/g-windows-900.webp" srcset="assets/photos/g-windows-600.webp 600w, assets/photos/g-windows-900.webp 900w" sizes="(min-width: 1000px) 32vw, (min-width: 600px) 48vw, 92vw" alt="Round and square tables beside the lit front windows" width="900" height="675" loading="lazy" decoding="async">
+
+          <span class="tile__cap"><span>Window tables</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></span>
         </button>
       </figure>
       <figure class="tile tile--tall" data-tile>
-        <button class="tile__btn" type="button" data-lb-open="2" data-full="assets/photos/g-biryani-1600.webp" data-caption="Biryani" data-alt="A biryani of fragrant basmati rice">
-          <img src="assets/photos/g-biryani-900.webp" srcset="assets/photos/g-biryani-600.webp 600w, assets/photos/g-biryani-900.webp 900w" sizes="(min-width: 1000px) 32vw, (min-width: 600px) 48vw, 92vw" alt="A biryani of fragrant basmati rice" width="900" height="1200" loading="lazy" decoding="async">
-          <span class="tile__cap"><span>Biryani</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></span>
+        <button class="tile__btn" type="button" data-lb-open="4" data-full="assets/photos/g-butter-1600.webp" data-caption="Butter chicken (illustrative photo)" data-alt="Butter chicken in a copper serving bowl">
+          <img src="assets/photos/g-butter-900.webp" srcset="assets/photos/g-butter-600.webp 600w, assets/photos/g-butter-900.webp 900w" sizes="(min-width: 1000px) 32vw, (min-width: 600px) 48vw, 92vw" alt="Butter chicken in a copper serving bowl" width="900" height="1200" loading="lazy" decoding="async">
+
+          <span class="tile__tag">Illustrative</span>
+          <span class="tile__cap"><span>Butter chicken</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></span>
+        </button>
+      </figure>
+      <figure class="tile tile--tall" data-tile>
+        <button class="tile__btn" type="button" data-lb-open="5" data-full="assets/photos/g-room-green-1600.webp" data-caption="Soft light, crystal pendants" data-alt="Tables beneath a crystal light fitting and a green-lit ceiling cove">
+          <img src="assets/photos/g-room-green-900.webp" srcset="assets/photos/g-room-green-600.webp 600w, assets/photos/g-room-green-900.webp 900w" sizes="(min-width: 1000px) 32vw, (min-width: 600px) 48vw, 92vw" alt="Tables beneath a crystal light fitting and a green-lit ceiling cove" width="900" height="1200" loading="lazy" decoding="async">
+
+          <span class="tile__cap"><span>Soft light, crystal pendants</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></span>
+        </button>
+      </figure>
+      <figure class="tile tile--wide" data-tile>
+        <button class="tile__btn" type="button" data-lb-open="6" data-full="assets/photos/g-thali-1600.webp" data-caption="A thali to share (illustrative photo)" data-alt="A steel thali of curries, dal and bread">
+          <img src="assets/photos/g-thali-900.webp" srcset="assets/photos/g-thali-600.webp 600w, assets/photos/g-thali-900.webp 900w" sizes="(min-width: 1000px) 32vw, (min-width: 600px) 48vw, 92vw" alt="A steel thali of curries, dal and bread" width="900" height="675" loading="lazy" decoding="async">
+
+          <span class="tile__tag">Illustrative</span>
+          <span class="tile__cap"><span>A thali to share</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></span>
+        </button>
+      </figure>
+      <figure class="tile tile--wide" data-tile>
+        <button class="tile__btn" type="button" data-lb-open="7" data-full="assets/photos/g-bar-1600.webp" data-caption="The bar and reception" data-alt="The wooden bar counter beneath a crystal chandelier, with framed photos on the wall">
+          <img src="assets/photos/g-bar-900.webp" srcset="assets/photos/g-bar-600.webp 600w, assets/photos/g-bar-900.webp 900w" sizes="(min-width: 1000px) 32vw, (min-width: 600px) 48vw, 92vw" alt="The wooden bar counter beneath a crystal chandelier, with framed photos on the wall" width="900" height="675" loading="lazy" decoding="async">
+
+          <span class="tile__cap"><span>The bar and reception</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></span>
         </button>
       </figure>
       <figure class="tile tile--square" data-tile>
-        <button class="tile__btn" type="button" data-lb-open="3" data-full="assets/photos/g-tandoori-1600.webp" data-caption="Chicken tikka" data-alt="Chicken tikka in a black serving dish">
+        <button class="tile__btn" type="button" data-lb-open="8" data-full="assets/photos/g-tandoori-1600.webp" data-caption="Chicken tikka (illustrative photo)" data-alt="Chicken tikka in a black serving dish">
           <img src="assets/photos/g-tandoori-900.webp" srcset="assets/photos/g-tandoori-600.webp 600w, assets/photos/g-tandoori-900.webp 900w" sizes="(min-width: 1000px) 32vw, (min-width: 600px) 48vw, 92vw" alt="Chicken tikka in a black serving dish" width="900" height="900" loading="lazy" decoding="async">
+
+          <span class="tile__tag">Illustrative</span>
           <span class="tile__cap"><span>Chicken tikka</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></span>
         </button>
       </figure>
       <figure class="tile tile--wide" data-tile>
-        <button class="tile__btn" type="button" data-lb-open="4" data-full="assets/photos/g-thali-1600.webp" data-caption="A thali to share" data-alt="A steel thali of curries, dal and bread">
-          <img src="assets/photos/g-thali-900.webp" srcset="assets/photos/g-thali-600.webp 600w, assets/photos/g-thali-900.webp 900w" sizes="(min-width: 1000px) 32vw, (min-width: 600px) 48vw, 92vw" alt="A steel thali of curries, dal and bread" width="900" height="675" loading="lazy" decoding="async">
-          <span class="tile__cap"><span>A thali to share</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></span>
-        </button>
-      </figure>
-      <figure class="tile tile--tall" data-tile>
-        <button class="tile__btn" type="button" data-lb-open="5" data-full="assets/photos/g-curry-1600.webp" data-caption="Rich, slow-cooked curry" data-alt="A dark, rich curry in a pan">
-          <img src="assets/photos/g-curry-900.webp" srcset="assets/photos/g-curry-600.webp 600w, assets/photos/g-curry-900.webp 900w" sizes="(min-width: 1000px) 32vw, (min-width: 600px) 48vw, 92vw" alt="A dark, rich curry in a pan" width="900" height="1200" loading="lazy" decoding="async">
-          <span class="tile__cap"><span>Rich, slow-cooked curry</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></span>
+        <button class="tile__btn" type="button" data-lb-open="9" data-full="assets/photos/g-room-wide-1600.webp" data-caption="Evening in the dining room" data-alt="The dining room set for the evening beside the front windows">
+          <img src="assets/photos/g-room-wide-900.webp" srcset="assets/photos/g-room-wide-600.webp 600w, assets/photos/g-room-wide-900.webp 900w" sizes="(min-width: 1000px) 32vw, (min-width: 600px) 48vw, 92vw" alt="The dining room set for the evening beside the front windows" width="900" height="675" loading="lazy" decoding="async">
+
+          <span class="tile__cap"><span>Evening in the dining room</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></span>
         </button>
       </figure>
       <figure class="tile tile--wide" data-tile>
-        <button class="tile__btn" type="button" data-lb-open="6" data-full="assets/photos/g-samosa-1600.webp" data-caption="Samosas and chutneys" data-alt="Samosas served with green and tamarind chutneys">
+        <button class="tile__btn" type="button" data-lb-open="10" data-full="assets/photos/g-samosa-1600.webp" data-caption="Samosas and chutneys (illustrative photo)" data-alt="Samosas served with green and tamarind chutneys">
           <img src="assets/photos/g-samosa-900.webp" srcset="assets/photos/g-samosa-600.webp 600w, assets/photos/g-samosa-900.webp 900w" sizes="(min-width: 1000px) 32vw, (min-width: 600px) 48vw, 92vw" alt="Samosas served with green and tamarind chutneys" width="900" height="675" loading="lazy" decoding="async">
+
+          <span class="tile__tag">Illustrative</span>
           <span class="tile__cap"><span>Samosas and chutneys</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></span>
         </button>
       </figure>
-      <figure class="tile tile--tall" data-tile>
-        <button class="tile__btn" type="button" data-lb-open="7" data-full="assets/photos/g-bowls-1600.webp" data-caption="Curries and rice" data-alt="Bowls of curry and rice from above">
-          <img src="assets/photos/g-bowls-900.webp" srcset="assets/photos/g-bowls-600.webp 600w, assets/photos/g-bowls-900.webp 900w" sizes="(min-width: 1000px) 32vw, (min-width: 600px) 48vw, 92vw" alt="Bowls of curry and rice from above" width="900" height="1200" loading="lazy" decoding="async">
-          <span class="tile__cap"><span>Curries and rice</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></span>
-        </button>
-      </figure>
       <figure class="tile tile--wide" data-tile>
-        <button class="tile__btn" type="button" data-lb-open="8" data-full="assets/photos/g-kebab-1600.webp" data-caption="Over the coals" data-alt="Skewers of marinated meat over the coals">
-          <img src="assets/photos/g-kebab-900.webp" srcset="assets/photos/g-kebab-600.webp 600w, assets/photos/g-kebab-900.webp 900w" sizes="(min-width: 1000px) 32vw, (min-width: 600px) 48vw, 92vw" alt="Skewers of marinated meat over the coals" width="900" height="675" loading="lazy" decoding="async">
-          <span class="tile__cap"><span>Over the coals</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></span>
-        </button>
-      </figure>
-      <figure class="tile tile--wide" data-tile>
-        <button class="tile__btn" type="button" data-lb-open="9" data-full="assets/photos/g-biryani-bowl-1600.webp" data-caption="Chicken biryani" data-alt="Chicken biryani in a white bowl">
+        <button class="tile__btn" type="button" data-lb-open="11" data-full="assets/photos/g-biryani-bowl-1600.webp" data-caption="Chicken biryani (illustrative photo)" data-alt="Chicken biryani in a white bowl">
           <img src="assets/photos/g-biryani-bowl-900.webp" srcset="assets/photos/g-biryani-bowl-600.webp 600w, assets/photos/g-biryani-bowl-900.webp 900w" sizes="(min-width: 1000px) 32vw, (min-width: 600px) 48vw, 92vw" alt="Chicken biryani in a white bowl" width="900" height="675" loading="lazy" decoding="async">
+
+          <span class="tile__tag">Illustrative</span>
           <span class="tile__cap"><span>Chicken biryani</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></span>
         </button>
       </figure>

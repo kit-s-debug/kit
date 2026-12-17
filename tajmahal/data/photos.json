@@ -1,14 +1,4 @@
 {
- "hero": {
-  "use": "Hero",
-  "id": "1617692855027-33b14f061079",
-  "thumb": 900
- },
- "order": {
-  "use": "Order band",
-  "id": "1626777552726-4a6b54c97e46",
-  "thumb": 900
- },
  "story-spices": {
   "use": "Our Story: the spice box",
   "id": "1532336414038-cf19250c5757",
@@ -79,39 +69,14 @@
   "id": "1604908176997-125f25cc6f3d",
   "thumb": 600
  },
- "g-curry": {
-  "use": "Gallery: Rich, slow-cooked curry",
-  "id": "1596797038530-2c107229654b",
-  "thumb": 600
- },
  "g-thali": {
   "use": "Gallery: A thali to share",
   "id": "1546833999-b9f581a1996d",
   "thumb": 600
  },
- "g-biryani": {
-  "use": "Gallery: Biryani",
-  "id": "1563379091339-03b21ab4a4f8",
-  "thumb": 600
- },
  "g-samosa": {
   "use": "Gallery: Samosas and chutneys",
   "id": "1601050690117-94f5f6fa8bd7",
-  "thumb": 600
- },
- "g-spices": {
-  "use": "Gallery: Whole spices",
-  "id": "1596040033229-a9821ebd058d",
-  "thumb": 600
- },
- "g-bowls": {
-  "use": "Gallery: Curries and rice",
-  "id": "1585937421612-70a008356fbe",
-  "thumb": 600
- },
- "g-kebab": {
-  "use": "Gallery: Over the coals",
-  "id": "1599487488170-d11ec9c172f0",
   "thumb": 600
  },
  "g-biryani-bowl": {

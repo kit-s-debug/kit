@@ -61,8 +61,9 @@ const panels = menu.categories.map((c, i) => {
 // ---------------------------------------------------------------- gallery
 const galleryItems = gallery.items.map((g, i) => `
       <figure class="tile tile--${g.shape || "square"}" data-tile>
-        <button class="tile__btn" type="button" data-lb-open="${i}" data-full="assets/photos/${g.image}-1600.webp" data-caption="${esc(g.caption)}" data-alt="${esc(g.alt)}">
+        <button class="tile__btn" type="button" data-lb-open="${i}" data-full="assets/photos/${g.image}-1600.webp" data-caption="${esc(g.caption)}${g.own === false ? " (illustrative photo)" : ""}" data-alt="${esc(g.alt)}">
           <img src="assets/photos/${g.image}-900.webp" srcset="assets/photos/${g.image}-600.webp 600w, assets/photos/${g.image}-900.webp 900w" sizes="(min-width: 1000px) 32vw, (min-width: 600px) 48vw, 92vw" alt="${esc(g.alt)}" width="900" height="${g.h || 900}" loading="lazy" decoding="async">
+${g.own === false ? '\n          <span class="tile__tag">Illustrative</span>' : ""}
           <span class="tile__cap"><span>${esc(g.caption)}</span>${use("i-plus")}</span>
         </button>
       </figure>`).join("") + "\n      ";
